@@ -33,7 +33,9 @@ Therefore, if the goal of your project is running an actual software that you de
 
 The only previous knowledge you need to use CloudSim is basic Java programming (as CloudSim is written in Java) and some knowledge about Cloud computing. Knowledge on programming IDEs like [Eclipse](http://www.eclipse.org/) or [NetBeans](http://netbeans.org/) is also handy, as they simplifies a lot application development tasks. Alternatively, [Ant](http://ant.apache.org/) or [Maven](http://maven.apache.org/) can be used for compilation of applications.
 
-CloudSim does not have to be installed: you just unpack the downloaded package on any directory, add it to your Java classpath and it is ready to be used. If you use Eclipse or NetBeans, you can add CloudSim as a project, and it will be available for further projects created via the IDE.
+CloudSim does not have to be installed: you just unpack the downloaded package on any directory, add it to your Java classpath and it is ready to be used. If you use Eclipse or NetBeans, you can add CloudSim as a project, and it will be available for further projects created via the IDE. 
+
+**The current version requires JDK 8.**
 
 ### 4. How can I learn more about CloudSim? ###
 
