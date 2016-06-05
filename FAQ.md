@@ -1,5 +1,3 @@
-# FAQ #
-
 Here, you find answer to the most recurrent questions in the CloudSim mailing list.
 
 
