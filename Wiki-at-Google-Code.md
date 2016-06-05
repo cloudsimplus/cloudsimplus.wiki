@@ -1,1 +1,0 @@
-[Wiki pages from the Google Code Repository can be accessed here.](https://code.google.com/archive/p/cloudsim/wikis)
